@@ -1,0 +1,308 @@
+{
+  "about": {
+    "browser": "firefox",
+    "version": "21.2.1"
+  },
+  "showall": true,
+  "lang": "en",
+  "dark": "system",
+  "favicon": "",
+  "tabtitle": "",
+  "greeting": "Nico",
+  "greetingsize": "2.9",
+  "pagegap": 2,
+  "pagewidth": 2200,
+  "time": true,
+  "main": true,
+  "dateformat": "auto",
+  "quicklinks": true,
+  "textShadow": 0.2,
+  "announcements": "major",
+  "review": -1,
+  "css": "",
+  "hide": {
+    "settingsicon": true,
+    "weatherdesc": false,
+    "weathericon": true
+  },
+  "linkstyle": "text",
+  "linktitles": true,
+  "linkbackgrounds": false,
+  "linknewtab": false,
+  "linksrow": "10",
+  "linkgroups": {
+    "on": true,
+    "selected": "",
+    "groups": [
+      ""
+    ],
+    "pinned": [],
+    "synced": []
+  },
+  "backgrounds": {
+    "type": "images",
+    "fadein": 0,
+    "blur": 0,
+    "bright": 0.34,
+    "frequency": "tabs",
+    "color": "#185A63",
+    "urls": "",
+    "images": "bonjourr-images-daylight",
+    "videos": "bonjourr-videos-daylight",
+    "queries": {},
+    "texture": {
+      "type": "none"
+    }
+  },
+  "clock": {
+    "size": 1.25,
+    "ampm": false,
+    "analog": false,
+    "seconds": true,
+    "ampmlabel": false,
+    "worldclocks": false,
+    "timezone": "auto"
+  },
+  "worldclocks": [],
+  "analogstyle": {
+    "face": "none",
+    "hands": "modern",
+    "shape": "round",
+    "border": "#ffff",
+    "background": "#fff2"
+  },
+  "weather": {
+    "city": "bangkok",
+    "unit": "metric",
+    "provider": "",
+    "moreinfo": "none",
+    "forecast": "never",
+    "temperature": "feelslike",
+    "geolocation": "off"
+  },
+  "notes": {
+    "on": false,
+    "width": 40,
+    "opacity": 0.1,
+    "align": "left",
+    "text": "## Edit this note!\n\n[ ] With markdown titles, lists, and checkboxes\n\n[ ] Learn more on https://bonjourr.fr/docs/overview"
+  },
+  "searchbar": {
+    "on": false,
+    "opacity": 0.1,
+    "newtab": false,
+    "suggestions": true,
+    "engine": "default",
+    "request": "",
+    "placeholder": ""
+  },
+  "quotes": {
+    "on": false,
+    "type": "classic",
+    "frequency": "day",
+    "author": false,
+    "last": 1767052068328
+  },
+  "font": {
+    "size": "14.75",
+    "family": "",
+    "system": true,
+    "weightlist": [],
+    "weight": "400"
+  },
+  "supporters": {
+    "enabled": true,
+    "closed": false,
+    "month": 12
+  },
+  "move": {
+    "selection": "single",
+    "layouts": {
+      "single": {
+        "items": {
+          "time": {
+            "text": "",
+            "box": "end center"
+          },
+          "main": {
+            "text": "",
+            "box": "baseline center"
+          },
+          "quicklinks": {
+            "text": "",
+            "box": "center"
+          },
+          "searchbar": {
+            "text": "",
+            "box": "center"
+          }
+        },
+        "grid": [
+          [
+            "time"
+          ],
+          [
+            "quicklinks"
+          ],
+          [
+            "main"
+          ]
+        ]
+      }
+    }
+  },
+  "linkskflkqf": {
+    "_id": "linkskflkqf",
+    "parent": "",
+    "order": 14,
+    "title": "Lumo",
+    "url": "https://lumo.proton.me/u/2/"
+  },
+  "linksdnkodk": {
+    "_id": "linksdnkodk",
+    "parent": "",
+    "order": 15,
+    "title": "ChatGPT",
+    "url": "https://chatgpt.com/"
+  },
+  "linksejpfrd": {
+    "_id": "linksejpfrd",
+    "parent": "",
+    "order": 17,
+    "title": "Copilot",
+    "url": "https://copilot.microsoft.com/"
+  },
+  "linksqfieoh": {
+    "_id": "linksqfieoh",
+    "parent": "",
+    "order": 16,
+    "title": "Gemini",
+    "url": "https://gemini.google.com/app"
+  },
+  "linksrhdbjq": {
+    "_id": "linksrhdbjq",
+    "parent": "",
+    "order": 8,
+    "title": "CoStar",
+    "url": "https://www.costar.com/str-user-registration/auth/validate?mode=hilton",
+    "icon": {
+      "type": "auto"
+    }
+  },
+  "linksrcqkka": {
+    "_id": "linksrcqkka",
+    "parent": "",
+    "order": 0,
+    "title": "Maps",
+    "url": "https://www.google.com/maps/place/Millennium+Hilton+Bangkok/@13.7284021,100.506931,17z/data=!3m1!4b1!4m9!3m8!1s0x30e298ddc78b3865:0xec6536435b99806a!5m2!4m1!1i2!8m2!3d13.7284021!4d100.5095113!16s%2Fg%2F120m106_?entry=ttu&g_ep=EgoyMDI1MTExMi4wIKXMDSoASAFQAw%3D%3D"
+  },
+  "linksojcdgf": {
+    "_id": "linksojcdgf",
+    "parent": "",
+    "order": 1,
+    "title": "Youtube",
+    "url": "https://www.youtube.com/"
+  },
+  "linksoipfjd": {
+    "_id": "linksoipfjd",
+    "parent": "",
+    "order": 2,
+    "title": "Firefly",
+    "url": "https://shr.fireflycloud.asia/login/login.aspx?prelogin=https%3a%2f%2fshr.fireflycloud.asia%2fparent-dashboard"
+  },
+  "linksfcmlom": {
+    "_id": "linksfcmlom",
+    "parent": "",
+    "order": 3,
+    "title": "MHB",
+    "url": "https://www.hilton.com/en/hotels/bkkhitw-millennium-hilton-bangkok/"
+  },
+  "linksjomdoc": {
+    "_id": "linksjomdoc",
+    "parent": "",
+    "order": 4,
+    "title": "MicroStrategy",
+    "url": "https://mstr.hilton.com/MicroStrategy/servlet/mstrWeb?continue"
+  },
+  "linksjjohkd": {
+    "_id": "linksjjohkd",
+    "parent": "",
+    "order": 5,
+    "title": "Power BI",
+    "url": "https://app.powerbi.com/groups/me/reports/a2e7dec7-5bd0-4792-aedc-934998574915/848e99e4d2d0ab76b35e?ctid=660292d2-cfd5-4a3d-b7a7-e8f7ee458a0a&experience=power-bi&bookmarkGuid=fb1b1985-0c3c-421d-8f28-361cf7964113"
+  },
+  "linksgcfceb": {
+    "_id": "linksgcfceb",
+    "parent": "",
+    "order": 6,
+    "title": "Lighthouse",
+    "url": "https://app.mylighthouse.com/login"
+  },
+  "linkshorbde": {
+    "_id": "linkshorbde",
+    "parent": "",
+    "order": 7,
+    "title": "Delphi",
+    "url": "https://hmap1.my.salesforce.com/home/home.jsp"
+  },
+  "linksiplaeq": {
+    "_id": "linksiplaeq",
+    "parent": "",
+    "order": 9,
+    "title": "STR",
+    "url": "https://clients.str.com/Compset.aspx",
+    "icon": {
+      "type": "auto"
+    }
+  },
+  "linksfffdmd": {
+    "_id": "linksfffdmd",
+    "parent": "",
+    "order": 10,
+    "title": "Elevate",
+    "url": "https://elevate.koddi.com/"
+  },
+  "linksfplqhb": {
+    "_id": "linksfplqhb",
+    "parent": "",
+    "order": 11,
+    "title": "Proton Mail",
+    "url": "https://mail.proton.me/u/2/inbox"
+  },
+  "linkslnmhga": {
+    "_id": "linkslnmhga",
+    "parent": "",
+    "order": 12,
+    "title": "Proton Pass",
+    "url": "https://pass.proton.me/"
+  },
+  "linksmaboqb": {
+    "_id": "linksmaboqb",
+    "parent": "",
+    "order": 13,
+    "title": "Proton Drive",
+    "url": "https://drive.proton.me/u/2/devices"
+  },
+  "greetingsmode": "auto",
+  "linkiconradius": 1.1,
+  "greetingscustom": {
+    "morning": "",
+    "afternoon": "",
+    "evening": "",
+    "night": ""
+  },
+  "pomodoro": {
+    "on": false,
+    "mode": "pomodoro",
+    "pause": 0,
+    "end": 0,
+    "timeFor": {
+      "pomodoro": 1500,
+      "break": 300,
+      "longbreak": 1200
+    },
+    "focus": false,
+    "sound": true,
+    "history": []
+  }
+}
